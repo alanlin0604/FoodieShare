@@ -15,7 +15,15 @@
       "Bash(tasklist:*)",
       "Bash(npx vite:*)",
       "Bash(netstat:*)",
-      "Bash(taskkill:*)"
+      "Bash(taskkill:*)",
+      "Bash(gcloud:*)",
+      "Bash(npx wrangler:*)",
+      "Bash(where gcloud:*)",
+      "Bash(gcloud.cmd config:*)",
+      "Bash(gcloud.cmd auth:*)",
+      "Bash(VITE_API_URL=https://foodieshare-api-598139488748.asia-east1.run.app/api npm run:*)",
+      "Bash(gh auth:*)",
+      "Bash(gh repo:*)"
     ]
   }
 }
